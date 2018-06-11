@@ -10,3 +10,6 @@ Welcome to the self_driving_nanodegree wiki!
 `Solution : sys.path.remove('/opt/ros/lunar/lib/python2.7/dist-packages')`
 
 
+2) import requests issue 
+`Error : not found`
+`Solution : in the acitvated terminal ,` **conda install requests**
