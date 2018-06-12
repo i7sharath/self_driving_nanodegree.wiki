@@ -14,7 +14,8 @@ Welcome to the self_driving_nanodegree wiki!
 `Error : not found`
 `Solution : in the acitvated terminal ,` **conda install requests**
 
-
+3) awesome link on extrapolation 
+[extrpolation](https://peteris.rocks/blog/extrapolate-lines-with-numpy-polyfit/)
 
 # Good Reads
 
