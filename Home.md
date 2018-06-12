@@ -13,3 +13,9 @@ Welcome to the self_driving_nanodegree wiki!
 2) import requests issue 
 `Error : not found`
 `Solution : in the acitvated terminal ,` **conda install requests**
+
+
+
+# Good Reads
+
+1) Basic [math](https://medium.com/@rohitrpatil/basic-linear-algebra-for-deep-learning-f537825b278f)
